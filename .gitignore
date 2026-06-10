@@ -1,0 +1,9 @@
+.env
+.claude/
+CLAUDE.md
+build/
+.gradle/
+.idea/
+*.iml
+*.local
+out/
